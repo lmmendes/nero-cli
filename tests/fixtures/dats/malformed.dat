@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<datafile>
+  <header>
+    <name>nes</name>
+    <description>This DAT is intentionally malformed for the atomic-rollback test
+  </header>
+  <game name="Broken">
+    <rom sha1="

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<datafile>
+  <header>
+    <name>nes</name>
+    <description>Nero test DAT — Nintendo Entertainment System (mini)</description>
+    <category>Standard DAT</category>
+    <version>2026-06-20</version>
+  </header>
+  <game name="Test Adventure (USA)">
+    <description>Test Adventure (USA)</description>
+    <rom name="Test Adventure (USA).nes"
+         size="32"
+         crc="0a0b0c0d"
+         md5="00112233445566778899aabbccddeeff"
+         sha1="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"/>
+  </game>
+  <game name="Test Quest (Europe)">
+    <description>Test Quest (Europe)</description>
+    <rom name="Test Quest (Europe).nes"
+         size="64"
+         crc="11223344"
+         md5="ffeeddccbbaa99887766554433221100"
+         sha1="bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"/>
+  </game>
+</datafile>
